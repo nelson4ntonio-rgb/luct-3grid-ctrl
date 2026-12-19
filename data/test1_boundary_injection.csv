@@ -1,0 +1,7 @@
+scenario,regime,crossings_or_f6_fires,rebounds_or_expelled,max_abs_delta,f7_guard_ok,unique_states,clk_c9,clk_mod20,clk_mod21
+occ_20_43_sum63,gate_1_permeable,42,0,0,1,0,0,0,0
+occ_21_42_sum63,gate_1_permeable,42,0,0,1,0,0,0,0
+occ_32_32_sum64,gate_0_saturated,0,140,0,1,0,0,0,0
+occ_40_30_sum70,gate_0_saturated,0,140,0,1,0,0,0,0
+inject_480u_F6_direct,baseline_f6,12,429,0,1,15,0,0,0
+inject_480u_F3_8_F9_4,dual_cross_dc28,1,28,0,1,40,0,0,0

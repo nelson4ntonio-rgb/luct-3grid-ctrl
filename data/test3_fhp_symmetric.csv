@@ -1,0 +1,4 @@
+regime,u_mean_q10000,rho_bow_q1000,rho_wake_q1000,u_wake_q10000,r2_q10000,deflections,max_dP,max_d3G
+classic_180,2090,1885,1660,2484,9563,0,0,0
+full_skin_3g,3837,1690,1807,5288,9607,49336,0,0
+bow_only_3g,3002,1744,1712,3635,9414,29118,0,0
